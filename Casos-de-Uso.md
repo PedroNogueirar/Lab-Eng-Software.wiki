@@ -1,22 +1,17 @@
 # UC01 — Orientar definição de tema e problema de pesquisa
 
-**Identificador:** UC01
+| Especificação de caso de uso | |
+|---|---|
+| **Identificador** | UC01 |
+| **Nome** | Orientar definição de tema e problema de pesquisa |
+| **Atores** | Principal: Estudante |
+| **Sumário** | O sistema conduz o estudante, por meio de perguntas guiadas (abordagem socrática), da ideia inicial de tema — muitas vezes vaga — até um problema de pesquisa bem definido, com objetivo geral e objetivos específicos. |
+| **Pré-condição** | Estudante iniciou uma nova sessão de orientação e possui ao menos uma ideia inicial de tema (mesmo que imprecisa). |
+| **Pós-condição** | Problema de pesquisa e objetivos (geral e específicos) registrados no perfil/memória do estudante. |
+| **Pontos de Inclusão** | - |
+| **Pontos de Extensão** | UC04 (Consultar checklist de progresso) é atualizado ao final |
 
-**Nome:** Orientar definição de tema e problema de pesquisa
-
-**Atores:** Principal: Estudante
-
-**Sumário:** O sistema conduz o estudante, por meio de perguntas guiadas (abordagem socrática), da ideia inicial de tema — muitas vezes vaga — até um problema de pesquisa bem definido, com objetivo geral e objetivos específicos.
-
-**Pré-condição:** Estudante iniciou uma nova sessão de orientação e possui ao menos uma ideia inicial de tema (mesmo que imprecisa).
-
-**Pós-condição:** Problema de pesquisa e objetivos (geral e específicos) registrados no perfil/memória do estudante.
-
-**Pontos de Inclusão:** -
-
-**Pontos de Extensão:** UC04 (Consultar checklist de progresso) é atualizado ao final
-
-### Fluxo Principal
+**Fluxo Principal**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -27,7 +22,7 @@
 | | 5. Sistema apresenta um resumo estruturado: tema, problema de pesquisa, objetivo geral e objetivos específicos. |
 | 6. Estudante confirma o resumo. Caso de uso encerrado. | |
 
-### Fluxo Alternativo: 3a. Estudante não sabe responder à pergunta
+**Fluxo Alternativo: 3a. Estudante não sabe responder à pergunta**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -35,7 +30,7 @@
 | | 2. Sistema oferece exemplos ou reformula a pergunta de forma mais simples. |
 | | 3. Sistema retorna ao passo 3 do fluxo principal. |
 
-### Fluxo Alternativo: 6a. Estudante rejeita o resumo apresentado
+**Fluxo Alternativo: 6a. Estudante rejeita o resumo apresentado**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -46,23 +41,18 @@
 
 # UC02 — Orientar estrutura do trabalho
 
-**Identificador:** UC02
+| Especificação de caso de uso | |
+|---|---|
+| **Identificador** | UC02 |
+| **Nome** | Orientar estrutura do trabalho |
+| **Atores** | Principal: Estudante |
+| **Sumário** | O sistema ajuda o estudante a entender o que deve conter em cada seção do TCC, com base nas normas ABNT e nas normas específicas da instituição. |
+| **Pré-condição** | Tema e problema de pesquisa já definidos (UC01 concluído, idealmente). |
+| **Pós-condição** | Estudante possui um roteiro claro das seções esperadas do trabalho. |
+| **Pontos de Inclusão** | - |
+| **Pontos de Extensão** | UC04 (Consultar checklist de progresso) é atualizado ao final |
 
-**Nome:** Orientar estrutura do trabalho
-
-**Atores:** Principal: Estudante
-
-**Sumário:** O sistema ajuda o estudante a entender o que deve conter em cada seção do TCC, com base nas normas ABNT e nas normas específicas da instituição.
-
-**Pré-condição:** Tema e problema de pesquisa já definidos (UC01 concluído, idealmente).
-
-**Pós-condição:** Estudante possui um roteiro claro das seções esperadas do trabalho.
-
-**Pontos de Inclusão:** -
-
-**Pontos de Extensão:** UC04 (Consultar checklist de progresso) é atualizado ao final
-
-### Fluxo Principal
+**Fluxo Principal**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -73,7 +63,7 @@
 | | 5. Sistema explica, seção por seção, o propósito e o conteúdo esperado, citando a norma de origem. |
 | 6. Estudante marca quais seções pretende iniciar. Caso de uso encerrado. | |
 
-### Fluxo de Exceção: Normas da instituição não encontradas na base de conhecimento
+**Fluxo de Exceção: Normas da instituição não encontradas na base de conhecimento**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -84,23 +74,18 @@
 
 # UC03 — Revisar texto escrito pelo estudante
 
-**Identificador:** UC03
+| Especificação de caso de uso | |
+|---|---|
+| **Identificador** | UC03 |
+| **Nome** | Revisar texto escrito pelo estudante |
+| **Atores** | Principal: Estudante |
+| **Sumário** | O estudante cola um trecho do texto já escrito e o sistema devolve comentários e perguntas apontando problemas de estrutura, argumentação, clareza e conformidade com as normas, sem reescrever o conteúdo. O sistema nunca reescreve o trecho integralmente por conta do estudante; no máximo, exemplifica o tipo de problema com um exemplo genérico não relacionado ao conteúdo do estudante. |
+| **Pré-condição** | Estudante possui um trecho de texto já redigido. |
+| **Pós-condição** | Estudante recebe feedback estruturado sem que o sistema tenha gerado texto substitutivo. |
+| **Pontos de Inclusão** | - |
+| **Pontos de Extensão** | UC04 (Consultar checklist de progresso) é atualizado ao final |
 
-**Nome:** Revisar texto escrito pelo estudante
-
-**Atores:** Principal: Estudante
-
-**Sumário:** O estudante cola um trecho do texto já escrito e o sistema devolve comentários e perguntas apontando problemas de estrutura, argumentação, clareza e conformidade com as normas, sem reescrever o conteúdo. O sistema nunca reescreve o trecho integralmente por conta do estudante; no máximo, exemplifica o tipo de problema com um exemplo genérico não relacionado ao conteúdo do estudante.
-
-**Pré-condição:** Estudante possui um trecho de texto já redigido.
-
-**Pós-condição:** Estudante recebe feedback estruturado sem que o sistema tenha gerado texto substitutivo.
-
-**Pontos de Inclusão:** -
-
-**Pontos de Extensão:** UC04 (Consultar checklist de progresso) é atualizado ao final
-
-### Fluxo Principal
+**Fluxo Principal**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -111,7 +96,7 @@
 | 5. Estudante reformula o texto com base no feedback. | |
 | 6. Estudante submete a nova versão para nova rodada de revisão. Caso de uso encerrado quando o estudante decide não revisar mais. | |
 
-### Fluxo Alternativo: 2a. Texto muito curto ou fora de contexto
+**Fluxo Alternativo: 2a. Texto muito curto ou fora de contexto**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -119,7 +104,7 @@
 | | 2. Sistema solicita mais informações (ex.: qual é o objetivo da seção). |
 | | 3. Sistema retorna ao passo 1 do fluxo principal. |
 
-### Fluxo Alternativo: 4a. Estudante discorda de um apontamento
+**Fluxo Alternativo: 4a. Estudante discorda de um apontamento**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -130,23 +115,18 @@
 
 # UC04 — Consultar checklist de progresso
 
-**Identificador:** UC04
+| Especificação de caso de uso | |
+|---|---|
+| **Identificador** | UC04 |
+| **Nome** | Consultar checklist de progresso |
+| **Atores** | Principal: Estudante |
+| **Sumário** | O sistema mantém e exibe o progresso do estudante ao longo das etapas do TCC, com base no histórico de interações registrado. |
+| **Pré-condição** | Estudante já interagiu ao menos uma vez com UC01, UC02 ou UC03. |
+| **Pós-condição** | Estudante tem visão clara do que já foi feito e do que falta fazer. |
+| **Pontos de Inclusão** | - |
+| **Pontos de Extensão** | - |
 
-**Nome:** Consultar checklist de progresso
-
-**Atores:** Principal: Estudante
-
-**Sumário:** O sistema mantém e exibe o progresso do estudante ao longo das etapas do TCC, com base no histórico de interações registrado.
-
-**Pré-condição:** Estudante já interagiu ao menos uma vez com UC01, UC02 ou UC03.
-
-**Pós-condição:** Estudante tem visão clara do que já foi feito e do que falta fazer.
-
-**Pontos de Inclusão:** -
-
-**Pontos de Extensão:** -
-
-### Fluxo Principal
+**Fluxo Principal**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
@@ -154,7 +134,7 @@
 | | 2. Sistema consulta o histórico do estudante e monta o checklist (etapas concluídas, em andamento e pendentes). |
 | | 3. Sistema apresenta o checklist e sugere qual deveria ser o próximo passo. Caso de uso encerrado. |
 
-### Fluxo de Exceção: Estudante sem histórico de interações
+**Fluxo de Exceção: Estudante sem histórico de interações**
 
 | Ações do Ator | Ações do Sistema |
 |---|---|
