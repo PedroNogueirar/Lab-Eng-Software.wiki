@@ -5,9 +5,9 @@
 | **Identificador** | UC01 |
 | **Nome** | Orientar definição de tema e problema de pesquisa |
 | **Atores** | Principal: Estudante |
-| **Sumário** | O sistema conduz o estudante, por meio de perguntas guiadas (abordagem socrática), da ideia inicial de tema — muitas vezes vaga — até um problema de pesquisa bem definido, com objetivo geral e objetivos específicos. |
+| **Sumário** | O sistema conduz o estudante, por meio de perguntas guiadas, da ideia inicial de tema, até um problema de pesquisa bem definido, com objetivo geral e objetivos específicos. |
 | **Pré-condição** | Estudante iniciou uma nova sessão de orientação e possui ao menos uma ideia inicial de tema (mesmo que imprecisa). |
-| **Pós-condição** | Problema de pesquisa e objetivos (geral e específicos) registrados no perfil/memória do estudante. |
+| **Pós-condição** | Problema de pesquisa e objetivos (geral e específicos) registrados no perfil do estudante. |
 | **Pontos de Inclusão** | - |
 | **Pontos de Extensão** | UC04 (Consultar checklist de progresso) é atualizado ao final |
 
