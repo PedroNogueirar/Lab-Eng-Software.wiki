@@ -1,3 +1,3 @@
 * [[Home]]
-  * [[Casos de Uso]]
+  * [[Especificação de casos de Uso]]
   * [[Wireframes]]
