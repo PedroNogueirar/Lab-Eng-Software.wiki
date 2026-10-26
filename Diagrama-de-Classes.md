@@ -2,8 +2,6 @@
 
 O diagrama apresenta a arquitetura de classes de todo o sistema, detalhando os componentes internos acionados a partir das interações dos dois atores.
 
-<img width="1651" height="913" alt="image" src="https://github.com/user-attachments/assets/1f8587b7-80bb-4e67-a05b-e6b17cde2829" />
-
 ## Orquestração da conversa
 
 A classe **SistemaTCChat** é o orquestrador central: recebe a pergunta/texto enviado pelo **Estudante**, monta o contexto de resposta e cria cada **Interacao** (pergunta, resposta e data/hora). Para isso, compõe quatro colaboradores internos:
