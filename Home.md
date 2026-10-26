@@ -23,5 +23,3 @@ Esta entrega (N1) cobre a definição do produto, o levantamento de requisitos, 
 3. [Wireframes](Wireframes) — protótipos de baixa fidelidade das telas principais
 4. [Casos de uso](Casos-de-Uso) — diagrama e especificação de UC01, UC03 e UC04
 5. [Diagrama de classes](Diagrama-de-Classes) — visão estrutural do domínio
-6. [Diagramas de sequência](Diagramas-de-Sequencia) — comportamento dos casos de uso centrais
-7. [Arquitetura e ferramentas](Arquitetura-e-Ferramentas) — microsserviços, stack prevista e base documental do RAG
