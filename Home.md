@@ -1,6 +1,6 @@
 # TCChat — Sistema Especialista em Apoio à Elaboração de TCC
 
-> Documentação de Projeto — **Entrega N1**
+> Documentação de Projeto
 > Laboratório de Engenharia de Software — Prof. Msc. Luiz Carlos Machi Lozano · São Paulo, 2026/2
 
 O **TCChat** é um **sistema especialista de apoio à elaboração de Trabalhos de Conclusão de Curso (TCC)**, construído sobre uma arquitetura de *Retrieval-Augmented Generation* (RAG) combinada a um Modelo de Linguagem de Grande Escala (LLM) consumido via API (OpenAI). A base documental é composta por material institucional de orientação de TCC: normas, manual do curso e boas práticas de metodologia científica.
