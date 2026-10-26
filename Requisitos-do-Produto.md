@@ -1,6 +1,6 @@
 # Requisitos do produto
 
-Os requisitos foram classificados em **Funcionais [RF]** e **Não Funcionais [RNF]**, priorizados em três níveis (Alta, Média, Baixa) e organizados no backlog do produto (GitHub Projects).
+Os requisitos foram classificados em **Funcionais [RF]** e **Não Funcionais [RNF]**, priorizados em três níveis (Alta, Média, Baixa) e organizados no backlog do produto.
 
 ## Requisitos Funcionais
 
@@ -39,8 +39,6 @@ Os requisitos foram classificados em **Funcionais [RF]** e **Não Funcionais [RN
 Todos os requisitos acima (RF e RNF) foram adicionados ao backlog do produto como *itens* (user stories/tarefas), priorizados conforme a coluna "Prioridade" e organizados por sprint/entrega no quadro de gestão do projeto (GitHub Projects/Issues), vinculado ao repositório do grupo:
 
 **Repositório:** [github.com/PedroNogueirar/Lab-Eng-Software](https://github.com/PedroNogueirar/Lab-Eng-Software)
-
-> *Link do quadro/Issues específico: a incluir pela equipe assim que o board for criado no repositório.*
 
 ---
 Anterior: [Definição da demanda](Definicao-da-Demanda) ·Próximo: [Wireframes](Wireframes)
