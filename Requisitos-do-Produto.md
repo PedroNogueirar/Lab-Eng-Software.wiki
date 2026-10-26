@@ -41,4 +41,4 @@ Todos os requisitos acima (RF e RNF) foram adicionados ao backlog do produto com
 **Repositório:** [github.com/PedroNogueirar/Lab-Eng-Software](https://github.com/PedroNogueirar/Lab-Eng-Software)
 
 ---
-Anterior: [Definição da demanda](Definicao-da-Demanda) ·Próximo: [Wireframes](Wireframes)
+Anterior: [Definição da demanda](Definicao-da-Demanda) · Próximo: [Wireframes](Wireframes)
