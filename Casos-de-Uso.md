@@ -17,7 +17,7 @@ O sistema tem dois perfis de usuário (**Estudante** e **Administrador/Coordena�
 | UC05 | Reprocessar base vetorial (RAG) | — | incluído por UC04 |
 | UC06 | Consultar logs de uso | Administrador | — |
 
-Juntos, UC01, UC03 e UC04 cobrem o ciclo essencial do sistema: a manutenção da base de conhecimento pelo administrador, a interação do estudante e a avaliação da qualidade da resposta gerada.
+Juntos, UC01, UC02 e UC04 cobrem o ciclo essencial do sistema: a manutenção da base de conhecimento pelo administrador, a interação do estudante e a avaliação da qualidade da resposta gerada.
 
 ---
 
