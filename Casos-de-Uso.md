@@ -61,39 +61,42 @@ Juntos, UC01, UC03 e UC04 cobrem o ciclo essencial do sistema: a manutenção da
 
 ---
 
-## UC03 — Avaliar/dar feedback sobre a resposta
+## UC02 — Visualizar histórico de conversas
 
 | Campo | Descrição |
 |---|---|
-| **Identificador** | UC03 |
-| **Nome** | Avaliar/dar feedback sobre a resposta |
+| **Identificador** | UC02 |
+| **Nome** | Visualizar histórico de conversas |
 | **Atores** | Principal: Estudante |
-| **Sumário** | O estudante avalia a resposta recebida do sistema (útil ou não útil) e pode, opcionalmente, registrar um comentário — permitindo à equipe do projeto identificar pontos de melhoria na base documental ou nas respostas geradas. |
-| **Pré-condição** | Estudante recebeu uma resposta do sistema em uma conversa originada por UC01. |
-| **Pós-condição** | Avaliação (e comentário opcional) registrada e vinculada à mensagem avaliada. |
+| **Sumário** | O estudante consulta as conversas anteriores mantidas pelo sistema, seleciona uma delas e visualiza suas interações (perguntas, respostas, fontes utilizadas e data/hora), podendo, a partir dela, retomar a conversa ou avaliar uma resposta já recebida. |
+| **Pré-condição** | Estudante autenticado no sistema. |
+| **Pós-condição** | Conversa selecionada exibida ao estudante, sem alteração do histórico registrado. |
 | **Pontos de inclusão** | — |
-| **Pontos de extensão** | Estende UC01 |
+| **Pontos de extensão** | UC03 (Avaliar/dar feedback sobre a resposta) pode ser acionado a partir de qualquer resposta exibida |
 
 ### Fluxo principal
 
 | # | Ator | Sistema |
 |---|---|---|
-| 1 | Estudante visualiza a resposta do sistema e aciona a opção de avaliação (útil / não útil). | |
-| 2 | | Registra a avaliação vinculada à mensagem. |
-| 3 | | Pergunta se o estudante deseja adicionar um comentário. |
-| 4 | Estudante escreve um comentário. | |
-| 5 | Estudante confirma o envio. | |
-| 6 | | Salva o feedback completo (avaliação + comentário). Caso de uso encerrado. |
+| 1 | Estudante acessa a área de histórico de conversas (painel lateral da tela de chat). | |
+| 2 | | Recupera as conversas registradas do estudante, ordenadas da mais recente para a mais antiga. |
+| 3 | | Exibe a lista de conversas, com a primeira pergunta e a data/hora de cada uma. |
+| 4 | Estudante seleciona uma conversa da lista. | |
+| 5 | | Recupera as interações da conversa selecionada (perguntas, respostas, fontes e data/hora), juntamente com as avaliações já registradas. |
+| 6 | | Exibe a conversa em ordem cronológica. |
+| 7 | Estudante consulta o conteúdo da conversa. Caso de uso encerrado. | |
 
-### Fluxo alternativo 4a — Estudante não deseja comentar
+### Fluxo alternativo 2a — Estudante não possui conversas registradas
 
-1. Estudante opta por não adicionar comentário.
-2. Sistema salva o feedback apenas com a avaliação (útil/não útil). Caso de uso encerrado.
+1. Sistema identifica que não há conversas registradas para o estudante.
+2. Sistema informa que o histórico está vazio e oferece a opção de iniciar uma nova conversa. Caso de uso encerrado.
 
-### Fluxo alternativo — Estudante altera uma avaliação já enviada
+### Fluxo alternativo 7a — Estudante retoma a conversa selecionada
 
-1. Estudante seleciona novamente a opção de avaliação na mesma mensagem.
-2. Sistema substitui a avaliação anterior pela nova, mantendo apenas o registro mais recente.
+| # | Ator | Sistema |
+|---|---|---|
+| 1 | Estudante envia uma nova mensagem na conversa exibida. | |
+| 2 | | Dá continuidade à conversa conforme o fluxo de UC01, registrando a nova interação no mesmo histórico. Caso de uso encerrado. |
 
 ---
 
